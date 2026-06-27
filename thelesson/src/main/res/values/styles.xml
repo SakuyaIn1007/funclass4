@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TabTextAppearanceUnselected" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">@font/mkt</item>
+        <item name="android:textColor">@color/black</item> <!-- 未选中时的字体颜色 -->
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TabTextAppearanceSelected" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">26sp</item>
+        <item name="android:fontFamily">@font/mkt</item>
+        <item name="android:textColor">@color/black</item> <!-- 选中时的字体颜色 -->
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="NewTabTextAppearanceUnselected" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">@font/mkt</item>
+        <item name="android:textColor">@color/black</item> <!-- 未选中时的字体颜色 -->
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="NewTabTextAppearanceSelected" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">32sp</item>
+        <item name="android:fontFamily">@font/mkt</item>
+        <item name="android:textColor">@color/black</item> <!-- 选中时的字体颜色 -->
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

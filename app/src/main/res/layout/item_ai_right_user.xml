@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView
+        android:id="@+id/userimg"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/student"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2024/7/31 07:56:56"
+        android:textColor="#A9A9A9"
+        android:layout_marginEnd="10dp"
+        app:layout_constraintTop_toTopOf="@id/userimg"
+        app:layout_constraintEnd_toStartOf="@id/userimg"/>
+    <TextView
+        android:id="@+id/text"
+        android:layout_width="wrap_content"
+        android:maxWidth="700dp"
+        android:layout_height="wrap_content"
+        android:text="sssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="5dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginStart="10dp"
+        android:background="@drawable/fragethree_message_back1"
+        app:layout_constraintTop_toBottomOf="@id/time"
+        app:layout_constraintEnd_toEndOf="@id/time"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintHorizontal_bias="1"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

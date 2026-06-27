@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Grid item spacing -->
+    <dimen name="item_spacing">8dp</dimen> <!-- 物品之间的间距 -->
+    <!-- Width of each grid item -->
+    <dimen name="grid_column_width">60dp</dimen> <!-- 每列的宽度 -->
+    <!-- Padding for the buttons -->
+    <dimen name="button_padding">15dp</dimen>
+    <!-- Margin for the buttons -->
+    <dimen name="button_margin">45dp</dimen>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 定义进度条样式 -->
+    <style name="CustomProgressBar" parent="android:Widget.ProgressBar.Horizontal">
+        <!-- 设置进度条的颜色 -->
+        <item name="android:progressTint">#1d32be</item> <!-- 设置进度部分的颜色 -->
+        <item name="android:progressBackgroundTint">#f6fbfe</item> <!-- 设置进度条背景的颜色 -->
+        <item name="android:progressDrawable">@drawable/custom_progress_bar</item> <!-- 自定义进度条的样式 -->
+    </style>
+</resources>

@@ -1,0 +1,27 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#ffffff"/>
+        </shape>
+    </item>
+
+
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent"/>
+            <corners android:radius="8dp"/>
+            <gradient
+                android:centerColor="@android:color/transparent"
+                android:endColor="#80000000"
+                android:startColor="#80000000"/>
+        </shape>
+    </item>
+
+    <item>
+        <bitmap
+            android:src="@drawable/backg4"
+            android:alpha="0.1"/> <!-- 调整 alpha 值来控制透明度 -->
+    </item>
+
+</layer-list>

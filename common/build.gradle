@@ -1,0 +1,54 @@
+plugins {
+    id 'com.android.library'
+    id 'org.jetbrains.kotlin.android'
+}
+def MODULE_NAME = "common"
+android {
+    namespace 'org.jxxy.debug.common'
+    compileSdk rootProject.ext.compileSdkVersion
+    defaultConfig {
+        minSdk rootProject.ext.minSdkVersion
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles "consumer-rules.pro"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    buildFeatures {
+        viewBinding = true
+    }
+}
+
+dependencies {
+    importDependencies(MODULE_NAME, dependencies)
+
+    // AndroidX 基础 - api 透传给所有子模块
+    api rootProject.ext.dep.appcompat
+    api rootProject.ext.dep.coreKtx
+    api rootProject.ext.dep.activity
+    api rootProject.ext.dep.constraintlayout
+    api rootProject.ext.dep.material
+
+    // Lifecycle
+    api rootProject.ext.dep.lifecycleRuntime
+    api rootProject.ext.dep.lifecycleViewModel
+    api rootProject.ext.dep.lifecycleLiveData
+
+    // 网络层
+    api rootProject.ext.dep.okhttp
+    api rootProject.ext.dep.gson
+
+    // 图片
+    api rootProject.ext.dep.glide
+}

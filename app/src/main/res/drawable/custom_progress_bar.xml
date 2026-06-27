@@ -1,0 +1,29 @@
+<!-- custom_progress_bar.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 进度条背景 -->
+    <item android:id="@android:id/background">
+        <shape>
+            <corners android:radius="10dp" /> <!-- 设置圆角半径，这里假设半径为10dp -->
+            <solid android:color="#e6e9f0" /> <!-- 背景颜色 -->
+        </shape>
+    </item>
+    <!-- 进度条填充部分 -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <corners android:radius="10dp" /> <!-- 设置圆角半径，这里假设半径为10dp -->
+                <solid android:color="#2031c1" /> <!-- 默认填充颜色为绿色 -->
+            </shape>
+        </clip>
+    </item>
+    <!-- 如果进度小于15，则设置为红色 -->
+    <item
+        android:id="@android:id/secondaryProgress">
+        <clip>
+            <shape>
+                <corners android:radius="10dp" /> <!-- 设置圆角半径，这里假设半径为10dp -->
+                <solid android:color="#e74b3c" /> <!-- 设置为红色 -->
+            </shape>
+        </clip>
+    </item>
+</layer-list>

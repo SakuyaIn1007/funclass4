@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <LinearLayout
+        android:id="@+id/top_nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:padding="16dp"
+        app:layout_constraintTop_toTopOf="parent">
+        <org.jxxy.debug.Mydefine.MyButton
+            android:id="@+id/btn_before_class"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="课前作业"
+            android:layout_weight="1"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"/>
+
+        <org.jxxy.debug.Mydefine.MyButton
+            android:id="@+id/btn_during_class"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="课中作业"
+            android:layout_weight="1"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"/>
+
+        <org.jxxy.debug.Mydefine.MyButton
+            android:id="@+id/btn_after_class"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="课后作业"
+            android:layout_weight="1"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"/>
+    </LinearLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="点击导航按钮以显示内容"
+        android:textSize="24sp"/>
+    <FrameLayout
+        android:id="@+id/content_frame_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/top_nav_bar">
+
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".fragments.UpLoadFragment">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="-16dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/ocrCard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="30dp"
+                android:clickable="true"
+                app:cardCornerRadius="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <com.example.teachertestwork.view.MyButton
+                    android:id="@+id/orcButton"
+                    android:layout_width="150dp"
+                    android:layout_height="50dp"
+                    android:background="#ff9501"
+                    android:fontFamily="@font/mkt"
+                    android:gravity="center"
+                    android:text="OCR识别"
+                    android:textSize="25sp" />
+            </androidx.cardview.widget.CardView>
+
+
+            <TextView
+                android:id="@+id/tv_CourseTypeTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:background="@drawable/bg_huang"
+                android:fontFamily="@font/mkt"
+                android:paddingStart="20dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="10dp"
+                android:text="学科"
+                android:textColor="@color/black"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/ocrCard" />
+
+
+            <!-- 选择科目类型 -->
+            <Spinner
+                android:id="@+id/spinner_course_type"
+                android:layout_width="150dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="20dp"
+                app:layout_constraintBottom_toBottomOf="@id/tv_CourseTypeTitle"
+                app:layout_constraintStart_toEndOf="@id/tv_CourseTypeTitle"
+                app:layout_constraintTop_toTopOf="@id/tv_CourseTypeTitle" />
+
+
+            <TextView
+                android:id="@+id/tv_ShowTypeTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="80dp"
+                android:background="@drawable/bg_huang"
+                android:fontFamily="@font/mkt"
+                android:paddingStart="20dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="10dp"
+                android:text="题型"
+                android:textColor="@color/black"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toEndOf="@id/spinner_course_type"
+                app:layout_constraintTop_toTopOf="@id/tv_CourseTypeTitle" />
+
+
+            <Spinner
+                android:id="@+id/spinner_show_type"
+                android:layout_width="150dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="20dp"
+                app:layout_constraintBottom_toBottomOf="@id/tv_ShowTypeTitle"
+                app:layout_constraintStart_toEndOf="@id/tv_ShowTypeTitle"
+                app:layout_constraintTop_toTopOf="@id/tv_ShowTypeTitle" />
+
+
+            <TextView
+                android:id="@+id/tv_UpLoadContentTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="30dp"
+                android:background="@drawable/bg_huang"
+                android:fontFamily="@font/mkt"
+                android:paddingStart="20dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="10dp"
+                android:text="题目内容"
+                android:textColor="@color/black"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_CourseTypeTitle" />
+
+            <EditText
+                android:id="@+id/et_content"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="40dp"
+                android:background="@drawable/edit_message_background"
+                android:fontFamily="@font/mkt"
+                android:hint="请输入题目内容"
+                android:textSize="24sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@id/tv_UpLoadContentTitle"
+                app:layout_constraintTop_toBottomOf="@id/tv_UpLoadContentTitle" />
+
+
+            <TextView
+                android:id="@+id/tv_UpLoadChoosesTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:background="@drawable/bg_huang"
+                android:fontFamily="@font/mkt"
+                android:paddingStart="20dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="10dp"
+                android:text="题目选项"
+                android:textColor="@color/black"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@id/tv_UpLoadContentTitle"
+                app:layout_constraintTop_toBottomOf="@id/et_content" />
+
+            <EditText
+                android:id="@+id/et_chooses"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="40dp"
+                android:background="@drawable/edit_message_background"
+                android:fontFamily="@font/mkt"
+                android:hint="选项（用逗号分隔）"
+                android:textSize="24sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@id/tv_UpLoadChoosesTitle"
+                app:layout_constraintTop_toBottomOf="@id/tv_UpLoadChoosesTitle" />
+
+
+            <TextView
+                android:id="@+id/tv_UpLoadAnswersTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:background="@drawable/bg_huang"
+                android:fontFamily="@font/mkt"
+                android:paddingStart="20dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="10dp"
+                android:text="正确答案"
+                android:textColor="@color/black"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@id/tv_UpLoadContentTitle"
+                app:layout_constraintTop_toBottomOf="@id/et_chooses" />
+
+            <EditText
+                android:id="@+id/et_answers"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="40dp"
+                android:background="@drawable/edit_message_background"
+                android:fontFamily="@font/mkt"
+                android:hint="答案（用逗号分隔）"
+                android:textSize="24sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@id/tv_UpLoadContentTitle"
+                app:layout_constraintTop_toBottomOf="@id/tv_UpLoadAnswersTitle" />
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="20dp"
+                app:cardCornerRadius="10dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/et_answers">
+
+                <com.example.teachertestwork.view.MyButton
+                    android:id="@+id/iv_PostQuestion"
+                    android:layout_width="200dp"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="#6495ed"
+                    android:fontFamily="@font/mkt"
+                    android:gravity="center"
+                    android:text="确定"
+                    android:textColor="@color/white"
+                    android:textSize="30sp" />
+            </androidx.cardview.widget.CardView>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

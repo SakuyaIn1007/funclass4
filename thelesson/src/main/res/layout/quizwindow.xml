@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="250dp"
+    android:layout_height="400dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="30dp">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layout_PostQuiz"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/tv_PostQuizTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="发布题目"
+                android:fontFamily="@font/mkt"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="15dp"/>
+
+            <ImageView
+                android:id="@+id/iv_PostQuizClose"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/close"
+                app:layout_constraintTop_toTopOf="@id/tv_PostQuizTitle"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginEnd="10dp"/>
+
+            <TextView
+                android:id="@+id/tv_InputQuizContentTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="请输入问题"
+                app:layout_constraintTop_toBottomOf="@id/tv_PostQuizTitle"
+                app:layout_constraintStart_toStartOf="parent"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:textSize="12sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="15dp"/>
+
+            <EditText
+                android:id="@+id/ed_InputQuizContent"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_InputQuizContentTitle"
+                android:hint="请输入题目内容"
+                android:textSize="10sp"
+                android:textColor="@color/black"
+                android:focusableInTouchMode="true"
+                android:inputType="text"/>
+
+            <TextView
+                android:id="@+id/tv_InputQuizOptionsTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                android:text="请输入选项内容"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@id/ed_InputQuizContent"
+                app:layout_constraintStart_toStartOf="@id/tv_InputQuizContentTitle"
+                android:layout_marginTop="10dp"/>
+
+            <EditText
+                android:id="@+id/ed_InputOptions1"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toBottomOf="@id/tv_InputQuizOptionsTitle"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:textSize="10sp"
+                android:hint="请输入选项A"
+                android:textColor="@color/black"
+                android:focusableInTouchMode="true"
+                android:inputType="text"/>
+
+            <EditText
+                android:id="@+id/ed_InputOptions2"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toBottomOf="@id/ed_InputOptions1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:textSize="10sp"
+                android:hint="请输入选项B"
+                android:textColor="@color/black"
+                android:focusableInTouchMode="true"
+                android:inputType="text"/>
+
+            <EditText
+                android:id="@+id/ed_InputOptions3"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toBottomOf="@id/ed_InputOptions2"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:textSize="10sp"
+                android:hint="请输入选项C"
+                android:textColor="@color/black"
+                android:focusableInTouchMode="true"
+                android:inputType="text"/>
+
+            <EditText
+                android:id="@+id/ed_InputOptions4"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toBottomOf="@id/ed_InputOptions3"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:textSize="10sp"
+                android:hint="请输入选项D"
+                android:textColor="@color/black"
+                android:focusableInTouchMode="true"
+                android:inputType="text"/>
+
+
+            <TextView
+                android:id="@+id/tv_InputQuizAnswerTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="请输入答案"
+                android:textStyle="bold"
+                android:fontFamily="@font/mkt"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                app:layout_constraintTop_toBottomOf="@id/ed_InputOptions4"
+                app:layout_constraintStart_toStartOf="@id/tv_InputQuizOptionsTitle"
+                android:layout_marginTop="10dp"/>
+
+            <EditText
+                android:id="@+id/ed_InputAnswer"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toBottomOf="@id/tv_InputQuizAnswerTitle"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:hint="请输入答案"
+                android:textSize="10sp"
+                android:textColor="@color/black"/>
+
+
+            <ImageView
+                android:id="@+id/iv_PostQuiz"
+                android:layout_width="100dp"
+                android:layout_height="30dp"
+                android:src="@drawable/postquiz"
+                app:layout_constraintTop_toBottomOf="@id/ed_InputAnswer"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:focusableInTouchMode="true"
+                android:inputType="text"/>
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+</androidx.cardview.widget.CardView>

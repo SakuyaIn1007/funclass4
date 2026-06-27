@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外层边框 -->
+    <item>
+        <shape>
+            <solid android:color="#8B4513"/> <!-- 外层边框颜色 -->
+            <corners android:radius="10dp"/> <!-- 圆角半径 -->
+        </shape>
+    </item>
+
+    <!-- 内层边框 -->
+    <item android:left="5dp" android:right="5dp" android:top="5dp" android:bottom="5dp">
+        <shape>
+            <solid android:color="@color/white"/> <!-- 内层边框颜色 -->
+            <corners android:radius="8dp"/> <!-- 圆角半径 -->
+        </shape>
+    </item>
+
+    <!-- 图片区域 -->
+    <item android:left="10dp" android:right="10dp" android:top="10dp" android:bottom="10dp">
+        <shape>
+            <solid android:color="@android:color/transparent"/> <!-- 图片背景颜色 -->
+            <corners android:radius="5dp"/> <!-- 圆角半径 -->
+        </shape>
+    </item>
+</layer-list>

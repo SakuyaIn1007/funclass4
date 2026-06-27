@@ -1,0 +1,655 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MyGradeActivity"
+    android:background="#DBE9FD">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/top"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ivMyGradeBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="10dp"
+            android:src="@drawable/goback2"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/className"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/mkt"
+            android:text="我的成绩"
+            android:layout_marginStart="5dp"
+            android:textSize="35sp"
+            android:textColor="@color/black"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivMyGradeBack"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_information"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/top"
+        app:layout_constraintStart_toStartOf="@id/top"
+        app:cardCornerRadius="8dp"
+        android:elevation="8dp"
+        android:layout_marginStart="17dp"
+        app:layout_constraintEnd_toStartOf="@id/cv_TeacherEvaluation"
+        android:layout_marginEnd="10dp"
+        app:layout_constraintHeight_percent="0.3">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/iv_StudentPhoto"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/stu1"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="15dp"/>
+
+            <TextView
+                android:id="@+id/tv_Hi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="你好,XXX"
+                app:layout_constraintTop_toTopOf="@id/iv_StudentPhoto"
+                app:layout_constraintStart_toEndOf="@id/iv_StudentPhoto"
+                app:layout_constraintBottom_toBottomOf="@id/iv_StudentPhoto"
+                android:fontFamily="@font/mkt"
+                android:layout_marginStart="30dp"
+                android:textSize="30sp"
+                android:textColor="@color/black"
+                android:textStyle="bold"/>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cv_Info1"
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/iv_StudentPhoto"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/cv_Info2"
+                app:cardCornerRadius="8dp"
+                android:elevation="8dp"
+                android:layout_marginStart="15dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/iv_MaxScoreIcon"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:src="@drawable/maxscore2"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginTop="5dp"/>
+
+                    <TextView
+                        android:id="@+id/tv_MaxScoreTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="考试最高得分"
+                        android:fontFamily="@font/mkt"
+                        android:textColor="@color/black"
+                        app:layout_constraintTop_toTopOf="@id/iv_MaxScoreIcon"
+                        app:layout_constraintBottom_toBottomOf="@id/iv_MaxScoreIcon"
+                        app:layout_constraintStart_toEndOf="@id/iv_MaxScoreIcon"
+                        android:layout_marginStart="5dp"
+                        android:textSize="18sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/tv_MaxScore"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="98"
+                        android:textStyle="bold"
+                        android:textSize="50sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/mkt"
+                        app:layout_constraintTop_toBottomOf="@id/tv_MaxScoreTitle"/>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cv_Info2"
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/iv_StudentPhoto"
+                app:layout_constraintStart_toEndOf="@id/cv_Info1"
+                app:cardCornerRadius="8dp"
+                android:elevation="8dp"
+                app:layout_constraintEnd_toStartOf="@id/cv_Info3"
+                android:layout_marginStart="15dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <ImageView
+                        android:id="@+id/iv_MaxGetASubjectIcon"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:src="@drawable/maxgeta2"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="5dp"/>
+
+                    <TextView
+                        android:id="@+id/tv_MaxGetASubjectTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="得A最多的科目"
+                        android:textSize="18sp"
+                        android:fontFamily="@font/mkt"
+                        android:textColor="@color/black"
+                        app:layout_constraintTop_toTopOf="@id/iv_MaxGetASubjectIcon"
+                        app:layout_constraintBottom_toBottomOf="@id/iv_MaxGetASubjectIcon"
+                        app:layout_constraintStart_toEndOf="@id/iv_MaxGetASubjectIcon"
+                        android:layout_marginStart="5dp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/tv_MaxGetAsubject"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="数学"
+                        android:textSize="46sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/mkt"
+                        android:textColor="@color/black"
+                        app:layout_constraintTop_toBottomOf="@id/tv_MaxGetASubjectTitle"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"/>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cv_Info3"
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/iv_StudentPhoto"
+                app:layout_constraintStart_toEndOf="@id/cv_Info2"
+                app:cardCornerRadius="8dp"
+                android:elevation="8dp"
+                app:layout_constraintEnd_toStartOf="@id/cv_Info4"
+                android:layout_marginStart="15dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/iv_GetACountIcon"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:src="@drawable/getacount2"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="5dp"/>
+
+                    <TextView
+                        android:id="@+id/tv_GetACountTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="累计得A数"
+                        android:fontFamily="@font/mkt"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        app:layout_constraintTop_toTopOf="@id/iv_GetACountIcon"
+                        app:layout_constraintBottom_toBottomOf="@id/iv_GetACountIcon"
+                        app:layout_constraintStart_toEndOf="@id/iv_GetACountIcon"
+                        android:layout_marginStart="5dp"
+                        android:textStyle="bold"/>
+
+
+                    <TextView
+                        android:id="@+id/tv_GetACount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="12"
+                        android:textSize="50sp"
+                        android:fontFamily="@font/mkt"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        app:layout_constraintTop_toBottomOf="@id/tv_GetACountTitle"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"/>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cv_Info4"
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/iv_StudentPhoto"
+                app:layout_constraintStart_toEndOf="@id/cv_Info3"
+                app:cardCornerRadius="8dp"
+                android:elevation="8dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginEnd="15dp"
+                android:layout_marginStart="15dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/iv_RankIcon"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:src="@drawable/rank2"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="5dp"/>
+
+                    <TextView
+                        android:id="@+id/tv_RankTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="班级排名"
+                        android:fontFamily="@font/mkt"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        app:layout_constraintTop_toTopOf="@id/iv_RankIcon"
+                        app:layout_constraintBottom_toBottomOf="@id/iv_RankIcon"
+                        app:layout_constraintStart_toEndOf="@id/iv_RankIcon"
+                        android:layout_marginStart="5dp"
+                        android:textStyle="bold"/>
+
+
+                    <TextView
+                        android:id="@+id/tv_Rank"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1"
+                        android:textSize="50sp"
+                        android:fontFamily="@font/mkt"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        app:layout_constraintTop_toBottomOf="@id/tv_RankTitle"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+                    <ImageView
+                        android:id="@+id/iv_Up3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/up3"
+                        app:layout_constraintBottom_toBottomOf="@id/tv_Rank"
+                        app:layout_constraintEnd_toStartOf="@id/tv_Rank"
+                        app:layout_constraintTop_toTopOf="@id/tv_Rank"
+                        app:layout_constraintStart_toStartOf="parent"/>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            </androidx.cardview.widget.CardView>
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+    
+    
+    
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_ScoreTongJi"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintStart_toStartOf="@id/cv_information"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintWidth_percent="0.38"
+        app:layout_constraintTop_toBottomOf="@id/cv_information"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="8dp"
+        android:elevation="8dp"
+        android:layout_marginBottom="20dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/tv_ScoreTongJi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="分数统计"
+                android:textSize="30sp"
+                android:fontFamily="@font/mkt"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="15dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"/>
+
+
+            <com.github.mikephil.charting.charts.BarChart
+                android:id="@+id/barchart"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_ScoreTongJi"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="10dp"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_HomeworkScore"
+        android:layout_width="376dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="@id/cv_ScoreTongJi"
+        app:layout_constraintStart_toEndOf="@id/cv_ScoreTongJi"
+        app:layout_constraintBottom_toBottomOf="@id/cv_ScoreTongJi"
+        app:layout_constraintEnd_toEndOf="@id/cv_information"
+        android:layout_marginStart="10dp"
+        app:cardCornerRadius="8dp"
+        android:elevation="8dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/tv_HomeworkScore"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="作业得分"
+                android:fontFamily="@font/mkt"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="15dp"
+                android:layout_marginStart="15dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_GradeScore"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_HomeworkScore"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginEnd="15dp"
+                android:layout_marginBottom="10dp"/>
+
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+    </androidx.cardview.widget.CardView>
+    
+    
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_TeacherEvaluation"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="@id/cv_information"
+        app:layout_constraintBottom_toBottomOf="@id/cv_information"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_percent="0.28"
+        app:cardCornerRadius="8dp"
+        android:elevation="8dp"
+        android:layout_marginEnd="17dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/tv_TeacherEvaluationTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="老师对我的评语"
+                android:fontFamily="@font/mkt"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:textSize="30sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"/>
+
+
+            <com.example.mygrade.WordGroupView
+                android:id="@+id/wordGroupView"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_TeacherEvaluationTitle"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:layout_marginTop="5dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="5dp"/>
+
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+    </androidx.cardview.widget.CardView>
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_Rankingboard"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="@id/cv_HomeworkScore"
+        app:layout_constraintBottom_toBottomOf="@id/cv_HomeworkScore"
+        app:layout_constraintEnd_toEndOf="@id/cv_TeacherEvaluation"
+        app:layout_constraintStart_toEndOf="@id/cv_HomeworkScore"
+        android:elevation="8dp"
+        app:cardCornerRadius="8dp"
+        android:layout_marginStart="10dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/tv_RankingBoardTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="学霸榜"
+                android:fontFamily="@font/mkt"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:textSize="30sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="15dp"
+                android:layout_marginStart="15dp"/>
+
+
+            <ImageView
+                android:id="@+id/iv_RankingStage"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:src="@drawable/rankingstage2"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_RankingBoardTitle"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginTop="30dp"/>
+
+
+            <ImageView
+                android:id="@+id/iv_top1"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/stu4"
+                app:layout_constraintBottom_toTopOf="@id/iv_RankingStage"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <ImageView
+                android:id="@+id/iv_top2"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/stu6"
+                app:layout_constraintTop_toTopOf="@id/iv_RankingStage"
+                app:layout_constraintStart_toStartOf="@id/iv_RankingStage"
+                android:layout_marginStart="30dp"
+                android:layout_marginTop="-10dp"/>
+
+            <ImageView
+                android:id="@+id/iv_top3"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/stu9"
+                app:layout_constraintTop_toTopOf="@id/iv_top2"
+                app:layout_constraintEnd_toEndOf="@id/iv_RankingStage"
+                android:layout_marginEnd="25dp"/>
+
+
+            <TextView
+                android:id="@+id/tv_Top1Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="徐宇航"
+                android:fontFamily="@font/mkt"
+                android:textStyle="bold"
+                app:layout_constraintTop_toTopOf="@id/iv_RankingStage"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="45dp"
+                android:textColor="@color/black"
+                android:textSize="20sp"/>
+
+
+            <TextView
+                android:id="@+id/tv_Top2Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="宋佳琪"
+                android:fontFamily="@font/mkt"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@id/iv_top2"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="35dp"
+                android:layout_marginStart="46dp"
+                android:textSize="18sp"/>
+
+
+            <TextView
+                android:id="@+id/tv_Top3Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="邬子轩"
+                android:fontFamily="@font/mkt"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                app:layout_constraintTop_toTopOf="@id/tv_Top2Name"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginEnd="42dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_RankingBoard"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintTop_toBottomOf="@id/iv_RankingStage"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="@id/iv_RankingStage"
+                app:layout_constraintEnd_toEndOf="@id/iv_RankingStage"
+                android:layout_marginBottom="10dp"/>
+
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

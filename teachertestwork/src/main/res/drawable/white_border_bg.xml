@@ -1,0 +1,9 @@
+<!-- white_border_bg.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@android:color/transparent" /> <!-- 填充颜色，这里设为透明 -->
+    <stroke
+        android:width="1dp"
+        android:color="@android:color/white" /> <!-- 边框宽度和颜色 -->
+    <corners android:radius="30dp" /> <!-- 圆角半径，保持与CardView的圆角一致 -->
+</shape>

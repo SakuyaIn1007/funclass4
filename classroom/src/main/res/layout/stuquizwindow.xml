@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="7dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:id="@+id/tv_QuizType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/mkt"
+            android:text="题目类型"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="15dp"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            android:textStyle="bold"/>
+
+        <ImageView
+            android:id="@+id/iv_QuizClose"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/close2"
+            app:layout_constraintTop_toTopOf="@id/tv_QuizType"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="10dp"/>
+
+        <TextView
+            android:id="@+id/tv_QuizContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/tv_QuizType"
+            android:text="    题目内容 题目内容 题目内容 题目内容 题目内容 题目内容 题目内容题目内容 题目内容 题目内容"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:padding="15dp"
+            android:textColor="@color/black"/>
+
+        <RadioGroup
+            android:id="@+id/rg_QuizOptionsGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/tv_QuizContent"
+            app:layout_constraintStart_toStartOf="@id/tv_QuizType">
+
+            <RadioButton
+                android:id="@+id/rb_QuizOption1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="选项1"
+                android:fontFamily="@font/mkt"
+                android:textColor="@color/black" />
+
+            <RadioButton
+                android:id="@+id/rb_QuizOption2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="选项2"
+                android:fontFamily="@font/mkt"
+                android:textColor="@color/black"/>
+
+            <RadioButton
+                android:id="@+id/rb_QuizOption3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="选项3"
+                android:fontFamily="@font/mkt"
+                android:textColor="@color/black"/>
+
+            <RadioButton
+                android:id="@+id/rb_QuizOption4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="选项4"
+                android:fontFamily="@font/mkt"
+                android:textColor="@color/black"/>
+        </RadioGroup>
+
+        <ImageView
+            android:id="@+id/iv_submit"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:src="@drawable/submit2"
+            app:layout_constraintTop_toBottomOf="@id/rg_QuizOptionsGroup"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_margin="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

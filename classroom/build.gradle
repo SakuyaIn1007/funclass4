@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.library'
+    id 'org.jetbrains.kotlin.android'
+}
+def MODULE_NAME = "classroom"
+android {
+    namespace 'com.example.classroom'
+    compileSdk rootProject.ext.compileSdkVersion
+    defaultConfig {
+        minSdk rootProject.ext.minSdkVersion
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles "consumer-rules.pro"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    buildFeatures {
+        viewBinding = true
+    }
+}
+
+dependencies {
+    implementation 'com.github.DingMouRen:LayoutManagerGroup:1e6f4f96eb'
+    implementation 'com.amap.api:location:6.3.0'
+    implementation 'com.amap.api:navi-3dmap:7.4.0_3dmap7.4.0'
+    implementation project(':interactiveboard')
+    implementation project(':bookresources')
+    implementation project(':notebook')
+    implementation project(':interactivevideo')
+    implementation project(':gamemodule')
+    importDependencies(MODULE_NAME, dependencies)
+    implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
+
+    implementation 'com.google.android.exoplayer:exoplayer:2.18.1'
+    implementation 'com.google.android.exoplayer:extension-rtmp:2.16.1'
+
+    implementation rootProject.ext.dep.mpAndroidChart
+}

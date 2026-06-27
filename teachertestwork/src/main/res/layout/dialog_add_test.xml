@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_marginTop="20dp"
+        android:id="@+id/layout_ed1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tv_TestTitleTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="标题"
+            android:fontFamily="@font/mkt"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            app:layout_constraintTop_toTopOf="@id/et_testTitle"
+            app:layout_constraintBottom_toBottomOf="@id/et_testTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginStart="10dp"/>
+
+        <EditText
+            android:id="@+id/et_testTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toEndOf="@id/tv_TestTitleTitle"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="30dp"
+            android:fontFamily="@font/mkt"
+            android:layout_marginStart="70dp"
+            android:background="@drawable/edit_message_background"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layout_ed2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/layout_ed1"
+        android:layout_marginTop="10dp">
+
+        <TextView
+            android:id="@+id/tv_TestTypeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="类型"
+            android:fontFamily="@font/mkt"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginStart="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <RadioGroup
+            android:id="@+id/rg_testType"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toEndOf="@id/tv_TestTypeTitle"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="70dp"
+            android:layout_marginEnd="30dp"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rb_homework"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="作业"
+                android:fontFamily="@font/mkt"
+                android:textSize="18sp"/>
+
+            <RadioButton
+                android:id="@+id/rb_exam"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="考试"
+                android:fontFamily="@font/mkt"
+                android:textSize="18sp"
+                android:layout_marginStart="20dp"/>
+
+        </RadioGroup>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layout_ed3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/layout_ed2"
+        android:layout_marginTop="10dp">
+
+        <TextView
+            android:id="@+id/tv_QuestionIdsTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="已选题目"
+            android:fontFamily="@font/mkt"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            app:layout_constraintTop_toTopOf="@id/et_questionIds"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="@id/et_questionIds"
+            android:layout_marginStart="10dp"/>
+
+        <EditText
+            android:id="@+id/et_questionIds"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            app:layout_constraintStart_toEndOf="@id/tv_QuestionIdsTitle"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="30dp"
+            android:fontFamily="@font/mkt"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:text="1,2,3,4,5,6,7,8,9"
+            android:hint="如有多个，用“,”分隔"
+            android:background="@drawable/edit_message_background"
+            android:layout_marginStart="30dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layout_ed4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/layout_ed3"
+        android:layout_marginTop="10dp">
+
+        <TextView
+            android:id="@+id/tv_JoinClassesTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="参与班级"
+            android:fontFamily="@font/mkt"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            app:layout_constraintTop_toTopOf="@id/spinner_joinClasses"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="@id/spinner_joinClasses"
+            android:layout_marginStart="10dp"
+            />
+
+        <Spinner
+            android:id="@+id/spinner_joinClasses"
+            android:layout_width="0dp"
+            android:layout_height="35dp"
+            app:layout_constraintStart_toEndOf="@id/tv_JoinClassesTitle"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="30dp"
+            android:layout_marginStart="30dp"
+            android:background="@drawable/shape_for_custom_spinner"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layout_ed5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/layout_ed4"
+        android:layout_marginTop="10dp">
+
+        <TextView
+            android:id="@+id/tv_StartTimeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="开始时间"
+            android:fontFamily="@font/mkt"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            app:layout_constraintTop_toTopOf="@id/et_startTime"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="@id/et_startTime"
+            android:layout_marginStart="10dp"/>
+
+        <EditText
+            android:id="@+id/et_startTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toEndOf="@id/tv_StartTimeTitle"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="30dp"
+            android:fontFamily="@font/mkt"
+            android:background="@drawable/edit_message_background"
+            android:layout_marginStart="30dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layout_ed6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/layout_ed5"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/tv_EndTimeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="结束时间"
+            android:fontFamily="@font/mkt"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            app:layout_constraintTop_toTopOf="@id/et_endTime"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="@id/et_endTime"
+            android:layout_marginStart="10dp"/>
+
+        <EditText
+            android:id="@+id/et_endTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toEndOf="@id/tv_EndTimeTitle"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="30dp"
+            android:fontFamily="@font/mkt"
+            android:background="@drawable/edit_message_background"
+            android:layout_marginStart="30dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.english">
+
+    <application>
+        <activity
+            android:name=".EnglishLinkActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EnglishWordActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

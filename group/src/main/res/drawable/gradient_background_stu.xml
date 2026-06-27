@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="#F5F6FA"
+        android:centerColor="#DBE9FD"
+        android:endColor="#DBE9FD"
+        android:angle="-90"
+        android:centerX="0.45"/> <!-- 调整这个值让 DBE9FD 的部分更多 -->
+</shape>

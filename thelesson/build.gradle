@@ -1,0 +1,47 @@
+plugins {
+    id 'com.android.library'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.example.thelesson'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 24
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles "consumer-rules.pro"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    viewBinding{
+        enabled=true
+    }
+}
+
+def MODULE_NAME = "thelesson"
+dependencies {
+    importDependencies(MODULE_NAME, dependencies)
+    implementation 'com.eightbitlab:blurview:1.6.3'
+    implementation rootProject.ext.dep.mpAndroidChart
+    implementation 'com.google.android.exoplayer:exoplayer:2.18.1'
+    implementation 'com.google.android.exoplayer:extension-rtmp:2.16.1'
+    implementation project(':bookresources')
+    implementation project(':interactivevideo')
+    testImplementation rootProject.ext.dep.junit
+    androidTestImplementation rootProject.ext.dep.extJunit
+    androidTestImplementation rootProject.ext.dep.espresso
+}

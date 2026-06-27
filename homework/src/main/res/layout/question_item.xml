@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tv_question_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="问题文本"
+        android:textSize="18sp"
+        android:paddingBottom="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/radio_group_answers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- 选项A -->
+        <RadioButton
+            android:id="@+id/rb_answer_a"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="选项 A"/>
+
+        <!-- 选项B -->
+        <RadioButton
+            android:id="@+id/rb_answer_b"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="选项 B"/>
+
+        <!-- 更多选项... -->
+    </RadioGroup>
+
+</LinearLayout>

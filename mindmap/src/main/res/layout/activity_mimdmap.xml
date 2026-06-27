@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/constraintLayout"
+    android:background="#DBE9FD">
+
+    <LinearLayout
+        android:id="@+id/sidePanel"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintWidth_percent="0.23">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            app:cardBackgroundColor="#FFFFFF"
+            android:layout_height="65dp"
+            app:cardCornerRadius="5dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="10dp"
+                    android:src="@drawable/goback"
+                    android:id="@+id/exit"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+                <ImageView
+                    android:layout_width="33dp"
+                    android:layout_height="33dp"
+                    android:layout_margin="15dp"
+                    android:padding="2dp"
+                    android:id="@+id/add"
+                    android:src="@drawable/ppus"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent" />
+
+                <TextView
+                    android:id="@+id/className"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/mkt"
+                    android:text="思维导图"
+                    android:layout_marginStart="5dp"
+                    android:textSize="35sp"
+                    android:textColor="#000000"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@id/exit"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:background="#F5F6FA"
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="5dp" />
+    </LinearLayout>
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        app:layout_constraintStart_toEndOf="@id/sidePanel"
+        app:layout_constraintWidth_percent="0.77"
+        tools:layout_editor_absoluteY="2dp" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/inputcard"
+        app:layout_constraintStart_toStartOf="@id/webView"
+        app:layout_constraintEnd_toEndOf="@id/webView"
+        app:layout_constraintBottom_toBottomOf="@id/webView"
+        android:layout_marginBottom="30dp"
+        android:layout_marginHorizontal="120dp"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        app:cardCornerRadius="10dp">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#FEF5F6FA">
+
+            <EditText
+                android:backgroundTint="#00000000"
+                android:id="@+id/inputtext"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:fontFamily="@font/mkt"
+                android:textSize="25dp"
+                android:hint="请输入思维导图的关键词(例如:如何学习数学方程)"
+                android:paddingStart="60dp"
+                android:textColorHint="#BB898989"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/creatBtn"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_percent="0.9" />
+
+            <com.example.mindmap.MyButton
+                android:id="@+id/creatBtn"
+                android:layout_width="130dp"
+                android:layout_height="60dp"
+                android:background="#6495ed"
+                android:fontFamily="@font/mkt"
+                android:gravity="center"
+                android:text="生成"
+                android:textColor="#ffffff"
+                android:textSize="29sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.0" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+    <ImageView
+        android:id="@+id/fullscreenButton2"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@drawable/bb"
+        android:alpha="0.95"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="30dp"
+        android:layout_marginEnd="30dp"
+         />
+
+    <ImageView
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="35dp"
+        android:layout_marginEnd="35dp"
+        android:id="@+id/fullscreenButton"
+        android:src="@drawable/full"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+         />
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,16 @@
+<resources  xmlns:android="http://schemas.android.com/apk/res/android">
+    <string name="app_name">homework</string>
+
+    <!-- 其他字符串资源 -->
+    <string name="select_subject">选择科目</string>
+    <string name="completion_degree">完成度</string>
+    <!-- 在 styles.xml 文件中 -->
+<!--    <style name="MySpinnerStyle">-->
+<!--        <item name="android:dropDownSelector">@color/black</item> &lt;!&ndash; 设置下拉菜单中项的文本颜色 &ndash;&gt;-->
+<!--        <item name="android:listPopupWindowStyle">@style/MyDropDownListViewStyle</item>-->
+<!--    </style>-->
+
+<!--    <style name="MyDropDownListViewStyle" parent="Widget.AppCompat.Light.DropDownListView">-->
+<!--        <item name="android:textColor">@color/black</item> &lt;!&ndash; 设置下拉列表的文本颜色 &ndash;&gt;-->
+<!--    </style>-->
+</resources>

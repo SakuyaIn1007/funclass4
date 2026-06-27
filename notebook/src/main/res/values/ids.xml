@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="action_heading1" type="id"/>
+    <item name="action_heading2" type="id"/>
+    <item name="action_heading3" type="id"/>
+    <item name="action_heading4" type="id"/>
+    <item name="action_heading5" type="id"/>
+    <item name="action_heading6" type="id"/>
+</resources>

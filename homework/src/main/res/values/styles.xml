@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <!-- Define the VerticalLine style -->
+    <style name="VerticalLine">
+        <item name="android:layout_width">1dp</item> <!-- 线条宽度 -->
+        <item name="android:layout_height">wrap_content</item> <!-- 线条高度，这里使用wrap_content以适应父布局 -->
+        <item name="android:background">@drawable/vertical_line_bg</item> <!-- 背景，可以是一个颜色或渐变 -->
+    </style>
+
+    <style name="ShapeAppearanceOverlay.CardView.Shape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">16dp</item>
+        <item name="cornerSizeTopRight">8dp</item>
+        <item name="cornerSizeBottomRight">16dp</item>
+        <item name="cornerSizeBottomLeft">8dp</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">bulletin_board</string>
+    <string name="show">&#xe60e;</string>
+    <string name="delay">&#xe61d;</string>
+
+
+    <!-- res/values/strings.xml -->
+    <string-array name="spinner_board_options" >
+        <item>全部通知</item>
+        <item>活动通知</item>
+        <item>表彰</item>
+        <item>学习任务</item>
+    </string-array>
+
+
+</resources>

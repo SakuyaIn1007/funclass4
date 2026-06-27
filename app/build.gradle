@@ -1,0 +1,77 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+def MODULE_NAME = "app"
+android {
+    namespace 'com.example.funclass2'
+    viewBinding {
+        enabled = true
+    }
+
+    defaultConfig {
+        applicationId "com.example.funclass2"
+        compileSdk rootProject.ext.compileSdkVersion
+        minSdk rootProject.ext.minSdkVersion
+        targetSdk rootProject.ext.targetSdkVersion
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    implementation rootProject.ext.dep.yviewpager
+    implementation rootProject.ext.dep.verticalTabLayout
+    implementation 'com.github.zfman:TimetableView:v2.0.7'
+    implementation rootProject.ext.dep.navigationUi
+    implementation rootProject.ext.dep.navigationFragment
+    implementation project(':thelesson')
+    implementation project(':interactiveboard')
+    implementation project(':notebook')
+    implementation project(':teacherclassroom')
+    implementation project(':english')
+    implementation project(':bulletin_board')
+    implementation project(':preview')
+    implementation 'androidx.test.ext:junit-ktx:1.2.1'
+    importDependencies(MODULE_NAME, dependencies)
+
+    implementation rootProject.ext.dep.mpAndroidChart
+
+    implementation 'com.gitee.Hancher:contribution-view:1.0.6'
+}
+//dependencies {
+//    implementation 'com.google.code.gson:gson:2.8.8'
+//    implementation 'com.squareup.okhttp3:okhttp:4.10.0'
+//    implementation 'cn.youngkaaa:yviewpager:0.4'
+//    implementation 'q.rorbin:VerticalTabLayout:1.2.5'
+//    implementation 'com.github.zfman:TimetableView:v2.0.7'
+//
+//    implementation 'androidx.core:core-ktx:1.10.1'
+//    implementation 'androidx.appcompat:appcompat:1.6.1'
+//    implementation 'com.google.android.material:material:1.11.0'
+//    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+//    implementation 'androidx.navigation:navigation-fragment-ktx:2.6.0'
+//    implementation 'androidx.navigation:navigation-ui-ktx:2.6.0'
+//    testImplementation 'junit:junit:4.13.2'
+//    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+//    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+//}

@@ -1,0 +1,76 @@
+<!-- res/layout/fragment_homework.xml -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/GradingToolBar_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/tv_TestIdTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="作业/考试号:"
+            android:fontFamily="@font/mkt"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/et_testId"
+            app:layout_constraintBottom_toBottomOf="@id/et_testId"
+            android:textColor="@color/black"
+            android:textSize="24dp"/>
+
+
+        <EditText
+            android:id="@+id/et_testId"
+            android:layout_width="400dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toEndOf="@id/tv_TestIdTitle"
+            android:background="@drawable/edit_message_background"
+            android:layout_marginStart="15dp"
+            android:fontFamily="@font/mkt"
+            android:hint="请输入需要查询的testId"/>
+
+        <ImageView
+            android:id="@+id/iv_fetch"
+            android:layout_width="30dp"
+            android:layout_height="0dp"
+            android:src="@drawable/resaerch"
+            app:layout_constraintTop_toTopOf="@id/et_testId"
+            app:layout_constraintBottom_toBottomOf="@id/et_testId"
+            app:layout_constraintStart_toEndOf="@id/et_testId"
+            android:layout_marginStart="20dp"/>
+
+
+
+
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_grading"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/GradingToolBar_layout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginTop="20dp"/>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

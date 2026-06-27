@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/your_blur_bitmap"
+    >
+
+    <androidx.cardview.widget.CardView
+        app:cardBackgroundColor="@color/white"
+        android:id="@+id/cardview1"
+        android:layout_width="100dp"
+        android:layout_height="80dp"
+        android:paddingStart="10dp"
+        android:layout_marginStart="20dp"
+        app:cardCornerRadius="80dp"
+        android:layout_marginTop="4dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <Spinner
+            android:id="@+id/spinner"
+            android:paddingStart="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white" />
+
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/wrong_questions_list"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/your_blur_bitmap"
+        android:clipToPadding="false"
+        android:divider="@drawable/recycler_view_divider"
+        android:dividerHeight="1dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/cardview1"
+        app:layout_constraintTop_toBottomOf="@+id/cardview1"
+        app:layout_constraintVertical_bias="0.0" />
+
+
+    <!--    &lt;!&ndash; Filters &ndash;&gt;-->
+<!--    <LinearLayout-->
+<!--        android:id="@+id/filters_layout"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="80dp"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:padding="16dp"-->
+<!--        android:background="@drawable/your_blur_bitmap"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/header_layout">-->
+
+<!--        &lt;!&ndash; Subject Spinner &ndash;&gt;-->
+<!--        <Spinner-->
+<!--            android:id="@+id/spinner_subjects"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:prompt="选择科目"-->
+<!--            app:layout_constraintEnd_toStartOf="@+id/button_search"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        &lt;!&ndash; Completion Status Spinner &ndash;&gt;-->
+<!--        <Spinner-->
+<!--            android:id="@+id/spinner_completion_status"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:prompt="完成度"-->
+<!--            app:layout_constraintEnd_toStartOf="@+id/button_search"-->
+<!--            app:layout_constraintStart_toEndOf="@+id/spinner_subjects"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        &lt;!&ndash; Search Button &ndash;&gt;-->
+<!--        <org.jxxy.debug.Mydefine.MyButton-->
+<!--            android:id="@+id/button_search"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="查询"-->
+<!--            android:layout_marginStart="16dp"-->
+<!--            app:layout_constraintStart_toEndOf="@+id/spinner_completion_status"/>-->
+<!--    </LinearLayout>-->
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

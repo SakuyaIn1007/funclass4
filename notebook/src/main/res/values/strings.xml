@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">notebook</string>
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="profile">Profile</string>
+    <string name="notes">Notes</string>
+    <string name="note_count">总共的笔记数是: %d 条</string>
+</resources>

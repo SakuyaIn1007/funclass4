@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">communicatespace</string>
+    <string name="thumb">&#xe931;</string>
+    <string name="message">&#xe937;</string>
+    <string name="share">&#xe932;</string>
+    <string name="love">&#xe60c;</string>
+    <string name="hava_love">&#xe633;</string>
+    <string name="all">&#xe713;</string>
+    <string name="hot">&#xe8c9;</string>
+    <string name="near">&#xe703;</string>
+    <string name="sendMessage">&#xe6be;</string>
+    <string name="mine">&#xe702;</string>
+    <string name="mine1">&#xe67e;</string>
+    <string name="mine2">&#xe607;</string>
+    <string name="find">&#xe63f;</string>
+    <string name="recent">&#xe651;</string>
+</resources>

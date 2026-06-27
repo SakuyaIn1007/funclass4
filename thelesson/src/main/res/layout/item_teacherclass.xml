@@ -1,0 +1,61 @@
+<!-- item_message.xml -->
+
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="160dp"
+    android:layout_margin="2dp"
+    android:layout_marginBottom="8dp"
+    android:layout_marginHorizontal="2dp"
+    app:cardCornerRadius="10dp"
+    app:cardBackgroundColor="@color/white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_height="match_parent"
+        android:layout_width="match_parent">
+
+        <ImageView
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/calssicon2"
+            android:id="@+id/classIcon"/>
+
+        <TextView
+            android:id="@+id/textClassName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="35sp"
+            android:textColor="@android:color/black"
+            android:maxLines="1"
+            android:fontFamily="@font/mkt"
+            android:text="语文课堂5-5班"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/classIcon"
+            app:layout_constraintEnd_toStartOf="@id/startClass"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+
+
+        <com.example.thelesson.defItems.MyButton
+            android:text="开始上课"
+            android:textSize="23dp"
+            android:gravity="center"
+            android:background="@drawable/rounded_blue_background"
+            android:textColor="@color/white"
+            android:id="@+id/startClass"
+            android:layout_width="120dp"
+            android:layout_height="60dp"
+            android:layout_marginEnd="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+        </com.example.thelesson.defItems.MyButton>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.cardview.widget.CardView>

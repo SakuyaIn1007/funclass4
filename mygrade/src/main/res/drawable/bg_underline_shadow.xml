@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 下划线层 -->
+    <item android:top="1dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#CCCCCC" /> <!-- 下划线颜色 -->
+        </shape>
+    </item>
+    <!-- 斜边阴影层 -->
+    <item android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#20000000" /> <!-- 半透明斜边阴影颜色 -->
+        </shape>
+    </item>
+</layer-list>

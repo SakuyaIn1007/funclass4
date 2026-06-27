@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardCover"
+    android:layout_width="match_parent"
+    android:layout_height="275dp"
+    android:layout_marginHorizontal="5dp"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="10dp"
+    app:layout_constraintTop_toTopOf="parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/imgCover"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <com.example.interactivevideo.TransparentToBlackView
+            android:layout_width="40dp"
+            android:layout_height="20dp"
+            app:layout_constraintTop_toTopOf="@id/videoTime"
+            app:layout_constraintBottom_toBottomOf="@id/videoTime"
+            app:layout_constraintStart_toStartOf="@id/videoTime"
+            app:layout_constraintEnd_toEndOf="@id/videoTime"
+            />
+        <TextView
+            android:id="@+id/videoTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:fontFamily="@font/mkt"
+            android:text="04:36"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/imgCover"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/intro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/mkt"
+            android:lineHeight="22sp"
+            android:maxLines="2"
+            android:text="简介简介简介简介"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:layout_marginHorizontal="2dp"
+            app:layout_constraintTop_toBottomOf="@id/imgCover" />
+
+        <TextView
+            android:id="@+id/info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginBottom="5dp"
+            android:fontFamily="@font/mkt"
+            android:maxLines="1"
+            android:text="作者"
+            android:textSize="15dp"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#FF0000</color>
+    <color name="yellow">#FF9800</color>
+    <color name="blue_p">#7F75F2</color>
+    <color name="dandanzi">#F3F0FF</color>
+    <color name="dandanhuang">#FFF6E6</color>
+    <color name="dandanhuangzi">#FBD45C</color>
+    <color name="dandanlv">#F0FFF6</color>
+    <color name="dandanlvzi">#8FEABF</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="yl">#FAA346</color>
+    <color name="y2">#FFE500</color>
+    <color name="r1">#FEDADD</color>
+    <color name="r2">#FAE88B</color>
+    <color name="r3">#C3FD8F</color>
+</resources>

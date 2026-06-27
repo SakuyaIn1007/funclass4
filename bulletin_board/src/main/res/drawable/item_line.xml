@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/item_line.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <size
+        android:width="800dp"
+        android:height="6dp" />
+    <solid android:color="#E0E0E0" />
+</shape>

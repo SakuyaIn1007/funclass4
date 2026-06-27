@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title_text_viewh"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="课后作业"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:padding="16dp"/>
+
+    <!-- Instructions -->
+    <TextView
+        android:id="@+id/instructions_text_viewh"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:text="请在下次课前完成以下作业，以巩固今天的学习成果。"
+        android:textSize="16sp"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@+id/title_text_viewh"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingTop="16dp"/>
+
+    <!-- Homework List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/homework_listh"
+        android:layout_width="0dp"
+        android:background="@color/white"
+
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@+id/instructions_text_viewh"
+        app:layout_constraintBottom_toTopOf="@+id/submit_buttonh"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:padding="16dp"/>
+
+    <!-- Submit Button -->
+    <org.jxxy.debug.Mydefine.MyButton
+        android:id="@+id/submit_buttonh"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="提交作业"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:padding="16dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

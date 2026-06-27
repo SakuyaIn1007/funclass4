@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 错题列表项布局 -->
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardPreventCornerOverlap="false"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="1262dp"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:padding="16dp">
+
+        <!-- 题目 -->
+
+        <!-- 正确答案 -->
+
+        <!-- 用户答案 -->
+
+        <!-- 错误分析 -->
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="102dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="12dp"
+            android:text="类型"
+            android:textSize="40sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="MissingConstraints"
+
+            />
+
+        <TextView
+            android:id="@+id/text_question"
+            android:layout_width="1057dp"
+            android:layout_height="37dp"
+            android:layout_marginStart="30dp"
+            android:paddingStart="10dp"
+            android:text="题目内容: "
+            android:textSize="20sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.029"
+            app:layout_constraintStart_toEndOf="@+id/textView"
+            app:layout_constraintTop_toTopOf="@+id/textView" />
+
+        <TextView
+            android:id="@+id/text_correct_answer"
+            android:layout_width="79dp"
+            android:layout_height="23dp"
+            android:layout_marginStart="220dp"
+            android:layout_marginTop="12dp"
+            android:text="问题答案: "
+            android:textSize="14sp"
+            app:layout_constraintStart_toEndOf="@+id/text_analysis"
+            app:layout_constraintTop_toBottomOf="@+id/text_question"
+            tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/text_user_answer"
+            android:layout_width="78dp"
+            android:layout_height="23dp"
+            android:text="学生答案: "
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/text_correct_answer"
+            app:layout_constraintTop_toBottomOf="@+id/text_correct_answer" />
+
+        <TextView
+            android:id="@+id/text_analysis"
+            android:layout_width="558dp"
+            android:layout_height="46dp"
+            android:layout_marginTop="32dp"
+            android:text="错题分析: "
+            android:textSize="18sp"
+
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/textView"
+            app:layout_constraintTop_toBottomOf="@+id/text_question" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

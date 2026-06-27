@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">communicatespace</string>
+    <string name="thumb">&#xe931;</string>
+    <string name="message">&#xe937;</string>
+    <string name="share">&#xe932;</string>
+    <string name="love">&#xe930;</string>
+    <string name="all">&#xe607;</string>
+    <string name="hot">&#xe8c9;</string>
+    <string name="near">&#xe703;</string>
+</resources>

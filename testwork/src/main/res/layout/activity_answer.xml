@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#DBE9FD">
+
+    <View
+        android:id="@+id/vv2"
+        android:layout_width="match_parent"
+        android:layout_height="15dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_HomeworkToolBar"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@+id/vv2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/cv_AnswerCard"
+        app:layout_constraintHeight_percent="0.08"
+        app:cardCornerRadius="10dp"
+        android:elevation="8dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:layout_marginStart="10dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/iv_HomeworkBack"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/goback2"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginStart="10dp"/>
+
+
+            <ImageView
+                android:id="@+id/iv_TimerIcon"
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:src="@drawable/clock"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/tv_Timer"
+                android:layout_marginEnd="30dp"/>
+
+            <!-- 添加一个 TextView 用于显示计时器 -->
+            <TextView
+                android:id="@+id/tv_Timer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:00"
+                android:fontFamily="@font/mkt"
+                android:textStyle="bold"
+                android:textSize="26sp"
+                android:textColor="#585858"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:layout_marginEnd="50dp" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- 左侧的 ViewPager 用于显示问题 -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:layout_marginVertical="10dp"
+        android:layout_marginStart="10dp"
+        android:id="@+id/viewPagerQuestions"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/cv_HomeworkToolBar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/cv_AnswerCard"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/rounded_corners222" />
+
+    <ImageView
+        android:layout_width="400dp"
+        android:layout_height="200dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:id="@+id/screenshot"/>
+
+    <com.example.testwork.DrawingView
+        android:visibility="gone"
+        android:id="@+id/dv"
+        android:background="@android:color/transparent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/cv_HomeworkToolBar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/cv_AnswerCard"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="20dp"
+        />
+
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        app:layout_constraintEnd_toEndOf="@+id/viewPagerQuestions"
+        app:layout_constraintBottom_toBottomOf="@+id/viewPagerQuestions"
+        android:src="@drawable/pen1"
+        android:id="@+id/pen"
+        android:layout_marginBottom="125dp"
+        android:layout_marginEnd="40dp"
+        />
+
+    <ImageView
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        app:layout_constraintBottom_toBottomOf="@+id/pen"
+        android:src="@drawable/easer"
+        android:id="@+id/easer"
+        app:layout_constraintEnd_toStartOf="@+id/pen"
+        android:layout_marginEnd="30dp"
+        android:visibility="invisible"
+        />
+
+
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        app:layout_constraintBottom_toBottomOf="@+id/pen"
+        android:src="@drawable/savenow"
+        android:id="@+id/savenow"
+        app:layout_constraintEnd_toStartOf="@+id/easer"
+        android:layout_marginEnd="30dp"
+        android:visibility="invisible"
+        />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_AnswerCard"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:cardBackgroundColor="#FCFDFD"
+        app:layout_constraintStart_toEndOf="@id/cv_HomeworkToolBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/cv_HomeworkToolBar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:cardCornerRadius="10dp"
+        android:elevation="8dp"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginBottom="10dp"
+        app:layout_constraintWidth_percent="0.22">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/tv_AnswerCardTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/mkt"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:text="答题卡"
+                android:textSize="30dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_marginTop="30dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewAnswerCard"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_AnswerCardTitle"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toTopOf="@id/b_card"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="30dp"
+                android:layout_marginEnd="10dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/b_card"
+                android:layout_width="150dp"
+                android:layout_height="50dp"
+                app:cardCornerRadius="5dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginBottom="30dp">
+                <com.example.testwork.view.MyButton
+                    android:id="@+id/iv_SubmitHomeworkAnswer"
+                    android:layout_width="150dp"
+                    android:layout_height="50dp"
+                    android:text="提交"
+                    android:textSize="25sp"
+                    android:textColor="@color/white"
+                    android:background="#88adf7"
+                    android:gravity="center" />
+            </androidx.cardview.widget.CardView>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+    <!-- 右侧的 RecyclerView 用于显示答题卡 -->
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

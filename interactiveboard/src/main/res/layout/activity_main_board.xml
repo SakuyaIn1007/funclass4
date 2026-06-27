@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainBoard">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/board_tab"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:background="#DBE9FD">
+
+        <ImageView
+            android:id="@+id/iv_BoardBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/goback2"
+            android:layout_marginStart="10dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_InteractiveBoard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="互动白板"
+            android:textSize="35sp"
+            android:fontFamily="@font/mkt"
+            app:layout_constraintTop_toTopOf="@id/iv_BoardBack"
+            app:layout_constraintStart_toEndOf="@id/iv_BoardBack"
+            app:layout_constraintBottom_toBottomOf="@id/iv_BoardBack"
+            android:layout_marginStart="5dp"
+            android:textColor="@color/black"/>
+
+        <ImageView
+            android:id="@+id/iv_PenButton"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/pen_normal"
+            app:layout_constraintTop_toTopOf="@id/iv_BoardBack"
+            app:layout_constraintBottom_toBottomOf="@id/iv_BoardBack"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="-200dp"/>
+
+        <ImageView
+            android:id="@+id/iv_ShapeButton"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/shape_normal"
+            app:layout_constraintTop_toTopOf="@id/iv_PenButton"
+            app:layout_constraintStart_toEndOf="@id/iv_PenButton"
+            android:layout_marginStart="80dp"/>
+
+
+        <ImageView
+            android:id="@+id/iv_ClearButton"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/clear_normal"
+            app:layout_constraintTop_toTopOf="@id/iv_PenButton"
+            app:layout_constraintStart_toEndOf="@id/iv_ShapeButton"
+            android:layout_marginStart="78dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <com.example.interactiveboard.InfiniteCanvasView
+        android:id="@+id/canvasView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/board_tab"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_pen"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:cardCornerRadius="50dp"
+        app:layout_constraintWidth_percent="0.6"
+        android:layout_marginBottom="20dp"
+        app:cardElevation="20dp"
+        android:visibility="visible"
+        app:cardBackgroundColor="#DBE9FD">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/pencilButton"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/pen"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginStart="80dp"
+                android:layout_marginBottom="10dp"/>
+
+            <ImageView
+                android:id="@+id/highlighterButton"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/highlighter"
+                app:layout_constraintStart_toEndOf="@id/pencilButton"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:layout_marginStart="30dp"
+                android:layout_marginBottom="10dp"/>
+
+            <ImageView
+                android:id="@+id/eraserButton"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/eraser"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/highlighterButton"
+                android:layout_marginStart="30dp"
+                android:layout_marginBottom="10dp"/>
+
+
+            <SeekBar
+                android:id="@+id/brushSizeSeekBar"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toEndOf="@id/eraserButton"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:layout_marginStart="50dp"/>
+
+
+
+            <ImageView
+                android:id="@+id/iv_TextBox"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/textbox"
+                app:layout_constraintStart_toEndOf="@id/brushSizeSeekBar"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_marginStart="20dp"/>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_shape"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:cardCornerRadius="50dp"
+        app:layout_constraintWidth_percent="0.35"
+        android:layout_marginBottom="20dp"
+        app:cardElevation="20dp"
+        android:visibility="gone"
+        android:background="#DBE9FD">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <ImageView
+                android:id="@+id/iv_Rectangle"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/rectangle"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginBottom="5dp"
+                android:layout_marginStart="80dp"/>
+
+            <ImageView
+                android:id="@+id/iv_Triangle"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/triangle"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/iv_Rectangle"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="50dp"/>
+
+            <ImageView
+                android:id="@+id/iv_Circle"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/circle"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/iv_Triangle"
+                android:layout_marginStart="50dp"
+                android:layout_marginBottom="8dp"/>
+
+
+
+
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+    </androidx.cardview.widget.CardView>
+
+
+    <ImageView
+        android:id="@+id/handButton"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@drawable/raisehand_pressed"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_margin="30dp"/>
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

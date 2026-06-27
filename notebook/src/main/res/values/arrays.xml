@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="font">
+        <item>mkt.ttf</item>
+        <item>zkw.ttf</item>
+    </array>
+    <array name="color_items">
+        <item>红色</item>
+        <item>黄色</item>
+        <item>绿色</item>
+        <item>蓝色</item>
+        <item>黑色</item>
+    </array>
+    <array name="text_back_color_items">
+        <item>白色</item>
+        <item>灰色</item>
+        <item>黑色</item>
+        <item>浅蓝</item>
+        <item>深蓝</item>
+    </array>
+</resources>
